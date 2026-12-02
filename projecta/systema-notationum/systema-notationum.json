@@ -1,6 +1,6 @@
 {
 	"nombre":	"Sistema de Notaciones",
-	"version":	"0.1",
+	"version":	"0.2",
 	"clase":	"adumbratio",
 	"tipo":		"pdf",
 	"tags":		["Lingüística", "Sistemas", "Filosofía"],
@@ -9,6 +9,11 @@
 	"sinopsis": 	"Un sistema de comunicación altamente simétrico por encima del idioma, capaz de expresarse sobre cualquier tema. Presenta una completitud de relaciones ontológicas para desarrollar toda idea posible.",
 
 	"versiones": [
+		{
+			"numero": "0.2",
+			"fecha": "2026.12.1",
+			"comentario": "snapshot 2, estructura del texto pulida"
+		},
 		{
 			"numero": "0.1",
 			"fecha": "2026.05.28",
