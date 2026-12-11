@@ -1,6 +1,6 @@
 {
 	"nombre":	"Plantilla LaTeX",
-	"version":	"0.6",
+	"version":	"0.5",
 	"clase":	"adumbratio",
 	"tipo":		"github",
 	"tags":		["Tipografía"],
@@ -12,18 +12,18 @@
 
 	"versiones": [
 		{
-			"numero": "0.6",
+			"numero": "0.5",
 			"fecha": "2026.12.11",
 			"comentario": "Soporte Multilingual",
-			"pdf": "plantilla-latex-v0.6.pdf"
+			"pdf": "plantilla-latex-v0.5.pdf"
 		},
 		{
-			"numero": "0.5",
+			"numero": "0.4",
 			"fecha": "2026.08.04",
 			"comentario": "Transición a carpeta de configuración"
 		},
 		{
-			"numero": "0.4",
+			"numero": "0.3",
 			"fecha": "2024.08.31",
 			"comentario": "Modificaciones y nuevo logo"
 		},
