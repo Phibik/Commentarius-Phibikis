@@ -1,0 +1,18 @@
+{
+	"nombre":	"Gramática del Latín",
+	"version":	"0.1",
+	"clase":	"adumbratio",
+	"tipo":		"pdf",
+	"tags":		["Apuntes"],
+	"importancia":	3.8,
+	
+	"sinopsis": 	"Gramática del latín, explicada en un extenso documento en catalán con todos los detalles correspondientes. Se empezó como unos apuntes para estudiar, no lo recomiendo para estudiar, pero sí como un documento para hacer consultas especificas.",
+
+	"versiones": [
+		{
+			"numero": "0.1",
+			"fecha": "2025.08.05",
+			"comentario": ""
+		}
+	]
+}

@@ -4,7 +4,7 @@
 	"clase":	"opus",
 	"tipo":		"github",
 	"tags":		["Sistemas", "Electrónica"],
-	"importancia":	2,
+	"importancia":	2.5,
 
 	"enlace": "https://github.com/Phibik/12bit-processor-vhdl",
 	

@@ -1,0 +1,41 @@
+{
+	"nombre":	"Plantilla LaTeX",
+	"version":	"0.6",
+	"clase":	"adumbratio",
+	"tipo":		"github",
+	"tags":		["Tipografía"],
+	"importancia":	2.5,
+
+	"enlace": "https://github.com/Phibik/Plantilla-LaTeX",
+	
+	"sinopsis": 	"Plantilla para escribir en LaTeX, usada en los demás proyectos. Contiene 2 estilos, 4 idiomas y 3 tipos de documentos. Esta muy trabajada con muchas decisiones de diseño propias y perfecionadas, pues es la base de mis otros proyectos.",
+
+	"versiones": [
+		{
+			"numero": "0.6",
+			"fecha": "2026.12.11",
+			"comentario": "Soporte Multilingual",
+			"pdf": "plantilla-latex-v0.6.pdf"
+		},
+		{
+			"numero": "0.5",
+			"fecha": "2026.08.04",
+			"comentario": "Transición a carpeta de configuración"
+		},
+		{
+			"numero": "0.4",
+			"fecha": "2024.08.31",
+			"comentario": "Modificaciones y nuevo logo"
+		},
+		{
+			"numero": "0.2",
+			"fecha": "2023.04.28",
+			"comentario": "Imágenes del logo"
+		},
+		{
+			"numero": "0.1",
+			"fecha": "2021.12.06",
+			"comentario": "Cajas de códigos"
+		}
+	]
+}

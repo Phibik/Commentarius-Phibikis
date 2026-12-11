@@ -4,7 +4,7 @@
 	"clase":	"opus",
 	"tipo":		"pdf",
 	"tags":		["Apuntes", "Electrónica"],
-	"importancia":	3,
+	"importancia":	3.49,
 	
 	"sinopsis": 	"Apuntes tomados durante el primer año de carrera en la UAB. Contiene introducción a los elementos pasivos básicos, leyes de Kirchhoff, métodos, teoremas y circuitos transitorios con condensadores y bobinas.",
 

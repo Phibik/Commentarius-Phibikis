@@ -4,7 +4,7 @@
 	"clase":	"opus",
 	"tipo":		"pdf",
 	"tags":		["Apuntes"],
-	"importancia":	3,
+	"importancia":	3.49,
 	
 	"sinopsis": 	"Apuntes tomados durante el primer año de carrera en la UAB. Contiene únicamente análisis vectorial en los tres tipos de sistemas de coordenadas. Destaca los gráficos tridimensionales implementados con LaTeX y Tikz.",
 

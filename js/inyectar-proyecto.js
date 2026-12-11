@@ -812,12 +812,54 @@ function renderVideoProject(meta, folder, projectId, activeVersionObj) {
 
 
 async function renderGithubProject(meta, folder, projectId, activeVersionObj) {
-    const tabVisorBtn = document.querySelector('[data-tab="tab-latex"]');
-    if (tabVisorBtn) {
-        tabVisorBtn.classList.add('hidden');
+    const githubUrl = activeVersionObj.enlace || meta.enlace || meta.github || meta.url || `https://github.com/Phibik/${projectId}`;
+
+    // Resolver PDF opcional por versión (ej. "pdf": "plantilla-latex-v0.6" o "plantilla-latex-v0.6.pdf")
+    const versiones = Array.isArray(meta.versiones) ? meta.versiones : [];
+    const versionesVerificadas = await Promise.all(
+        versiones.map(async (v) => {
+            if (v.disponible === false || !v.pdf) {
+                return { ...v, _resolvedPdf: null };
+            }
+            const rawPdf = String(v.pdf).trim();
+            const candidatePdf = /^https?:\/\//i.test(rawPdf)
+                ? rawPdf
+                : `${folder}/${rawPdf.toLowerCase().endsWith('.pdf') ? rawPdf : `${rawPdf}.pdf`}`;
+
+            const existe = await verificarArchivoLocal(candidatePdf);
+            return { ...v, _resolvedPdf: existe ? candidatePdf : null };
+        })
+    );
+
+    const activeEntry = versionesVerificadas.find(v => String(v.numero) === String(meta.version));
+    let activePdfUrl = activeEntry ? activeEntry._resolvedPdf : null;
+
+    // Por si se define "pdf" a nivel raíz del JSON en lugar de dentro de la versión
+    if (!activePdfUrl && meta.pdf) {
+        const rawRootPdf = String(meta.pdf).trim();
+        const candidateRootPdf = /^https?:\/\//i.test(rawRootPdf)
+            ? rawRootPdf
+            : `${folder}/${rawRootPdf.toLowerCase().endsWith('.pdf') ? rawRootPdf : `${rawRootPdf}.pdf`}`;
+        if (await verificarArchivoLocal(candidateRootPdf)) {
+            activePdfUrl = candidateRootPdf;
+        }
     }
 
-    const githubUrl = activeVersionObj.enlace || meta.enlace || meta.github || meta.url || `https://github.com/Phibik/${projectId}`;
+    const tabVisorBtn = document.querySelector('[data-tab="tab-latex"]');
+    if (tabVisorBtn) {
+        if (activePdfUrl) {
+            tabVisorBtn.textContent = "Visor PDF";
+            tabVisorBtn.classList.remove('hidden');
+        } else {
+            tabVisorBtn.classList.add('hidden');
+        }
+    }
+
+    const iframeElem = document.getElementById('proj-pdf-iframe');
+    if (iframeElem && activePdfUrl) {
+        iframeElem.classList.remove('is-video');
+        iframeElem.src = activePdfUrl;
+    }
 
     const esZipLocal = Boolean(activeVersionObj.zip_local ?? meta.zip_local);
     const zipUrl = esZipLocal
@@ -853,15 +895,15 @@ async function renderGithubProject(meta, folder, projectId, activeVersionObj) {
         btnSecondary.removeAttribute('download');
     }
 
-    renderVersionesList(meta.versiones, meta.version, (v) => {
+    renderVersionesList(versionesVerificadas, meta.version, (v) => {
         if (v.disponible === false || v.enlace === false) return null;
+        if (v._resolvedPdf) return v._resolvedPdf;
 
         const isCurrent = String(v.numero) === String(meta.version);
         if (isCurrent) {
             return v.enlace || v.url || githubUrl;
         }
 
-        // Las versiones anteriores solo son clicables si tienen enlace explícito (ej. a un release/tag)
         return v.enlace || v.url || null;
     });
 }

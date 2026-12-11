@@ -23,6 +23,8 @@ FORMAT <id>.json
 	"tags":		["Filosofía"]	(array de temes)
 	"importancia":	1,		(options: 0 (molt destacat, nomes uns pocs), 1 (destacat), 2 (normal), 3 (menor))
 
+	"enlace": "https://" (opcional, para el github o video)
+
 	"sinopsis": "Este proyecto trata de...",
 
 	"imagenes": 1,		(opcional, numero de imagenes, formato <id>-n.png)
@@ -33,12 +35,13 @@ FORMAT <id>.json
 	"versiones": [
 		{
 			"numero": "1.3",
-			"fecha": "2026.01.01"
-			"comentario": "Arreglado"
+			"fecha": "2026.01.01",
+			"comentario": "Arreglado",
+			"pdf": "mi-proyecto-v1.3.pdf" (opcional, para github con algun pdf clave)
 		},
 		{
 			"numero": "1.2",
-			"fecha": "2025.01.01"
+			"fecha": "2025.01.01",
 			"comentario": "snapshot 1"
 		}
 	]
