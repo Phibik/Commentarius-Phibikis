@@ -6,7 +6,7 @@
 "Surge la necesidad de expandir en un futuro el sistema de notaciones, con una nueva parte o capítulo sobre el lenguaje matemático, como el tercer fundamento; estos serian el hiperlenguaje figueroliano, los diagramas figuerolianos y el lenguaje matemático. Estará pendiente explicar la notación estándar propuesta por mí, como la notación de los cuantificadores acotados y sobretodo las definiciones recursivas sobre listas de valores de forma x_{i:j} \\equiv x_{i},x_{i+1},...,x_{j-1},x_{j} sin usar \"...\"."
 	},
 	{
-		"fecha": "2026.12.28",
+		"fecha": "2026.12.17",
 		"proyecto": "sobre-demostraciones",
 		"texto":
 "Tras leer Book of Proof (aún queda hacer algunos ejercicios), empecé a desarrollar un artículo o apuntes sobre una expansión propia de lo aprendido, contemplando visiones formales e informales para aclarar el modus operandi subyacente."
