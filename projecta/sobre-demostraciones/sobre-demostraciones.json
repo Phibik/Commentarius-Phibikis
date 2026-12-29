@@ -1,0 +1,18 @@
+{
+	"nombre":	"Sobre Demostraciones",
+	"version":	"0.1",
+	"clase":	"adumbratio",
+	"tipo":		"pdf",
+	"tags":		["Artículo", "Matemáticas"],
+	"importancia":	3.3,
+	
+	"sinopsis": 	"Artículo sobre los formatos y tipos de demostraciones matemáticas. Se razona el por qué y cómo se construyen las demostraciones que se encuentran en los libros, ya que estas condensan y dan por sentado estas bases de las demostraciones.",
+
+	"versiones": [
+		{
+			"numero": "0.1",
+			"fecha": "2026.12.29",
+			"comentario": "Snapshot 1"
+		}
+	]
+}
